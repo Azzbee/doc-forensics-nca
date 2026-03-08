@@ -1,0 +1,35 @@
+# Core ML/DL
+torch>=2.0
+torchvision>=0.15
+
+# Image processing
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.11
+Pillow>=10.0
+scikit-image>=0.21
+
+# Visualization
+matplotlib>=3.7
+imageio>=2.31
+imageio-ffmpeg>=0.4
+
+# Web interface
+gradio>=4.0
+
+# Document processing
+pdf2image>=1.16
+PyMuPDF>=1.23  # fitz
+
+# OCR
+pytesseract>=0.3
+python-doctr>=0.7
+
+# PDF generation
+reportlab>=4.0
+
+# Progress bars
+tqdm>=4.66
+
+# Type hints
+typing-extensions>=4.8
